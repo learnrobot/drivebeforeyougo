@@ -1,0 +1,38 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Neon Line-Art: Oriental Pearl Tower, Shanghai -->
+  <!-- Ground horizon -->
+  <line x1="20" y1="108" x2="100" y2="108" stroke="#2C9999" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+
+  <!-- Antenna Spire -->
+  <line x1="60" y1="8" x2="60" y2="25" stroke="#FFFB03" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="60" cy="14" r="2" fill="#FFFB03"/>
+
+  <!-- Space Capsule (Top Small Sphere) -->
+  <circle cx="60" cy="30" r="5" stroke="#E2E8F0" stroke-width="2.2"/>
+
+  <!-- Upper Shaft -->
+  <line x1="57" y1="35" x2="57" y2="44" stroke="#E2E8F0" stroke-width="2"/>
+  <line x1="63" y1="35" x2="63" y2="44" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Upper Main Sphere -->
+  <circle cx="60" cy="52" r="9" stroke="#E2E8F0" stroke-width="2.3"/>
+  <path d="M52 52 H68" stroke="#FFFB03" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Twin/Triple Central Columns -->
+  <line x1="54.5" y1="60.5" x2="54.5" y2="75" stroke="#2C9999" stroke-width="2"/>
+  <line x1="60" y1="61" x2="60" y2="74" stroke="#E2E8F0" stroke-width="2"/>
+  <line x1="65.5" y1="60.5" x2="65.5" y2="75" stroke="#2C9999" stroke-width="2"/>
+
+  <!-- Lower Main Sphere -->
+  <circle cx="60" cy="84" r="12" stroke="#E2E8F0" stroke-width="2.4"/>
+  <path d="M49 84 H71" stroke="#FFFB03" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="60" cy="84" r="3" stroke="#2C9999" stroke-width="1.6"/>
+
+  <!-- Iconic Slanted Tripod Support Legs -->
+  <line x1="50" y1="91" x2="34" y2="108" stroke="#E2E8F0" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="70" y1="91" x2="86" y2="108" stroke="#E2E8F0" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="60" y1="96" x2="60" y2="108" stroke="#2C9999" stroke-width="2.1" stroke-linecap="round"/>
+
+  <!-- Subtle Skyline Accent -->
+  <path d="M24 108 V97 H31 V108 M89 108 V95 H96 V108" stroke="#2C9999" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.65"/>
+</svg>
