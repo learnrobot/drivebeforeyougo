@@ -31,8 +31,6 @@
     "city": "Rio de Janeiro",
     "country": "Brazil",
     "region": "South America",
-    "flag": "🇧🇷",
-    "badge": "BR · Right-Hand",
     "symbol": "assets/symbols/christ_the_redeemer.svg",
     "driveSide": "Right-Hand",
     "unit": "km/h",
@@ -42,12 +40,10 @@
     "id": "shanghai",
     "city": "Shanghai",
     "country": "China",
-    "displayTitle": "Shanghai, China",
     "region": "East Asia",
     "symbol": "assets/symbols/oriental_pearl.svg",
     "driveSide": "Right-Hand",
     "unit": "km/h",
-    "tagline": "Coming Soon — Navigate elevated expressways, e-bike lanes, and neon-lit boulevards.",
     "status": "coming_soon"
   }
 ]
