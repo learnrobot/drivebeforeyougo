@@ -1,0 +1,28 @@
+<svg viewBox="0 0 280 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="brRotatoria" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#brRotatoria)">
+    <!-- Official Brazilian A-12 Rotatória (Counter-Clockwise Roundabout) Sign -->
+    <rect x="34" y="32" width="84" height="84" rx="9" transform="rotate(45 76 74)" fill="#FACC15" stroke="#0F172A" stroke-width="4.5"/>
+    <rect x="40" y="38" width="72" height="72" rx="5" transform="rotate(45 76 74)" stroke="#0F172A" stroke-width="2.2"/>
+    <!-- Counter-Clockwise Arrows -->
+    <g transform="translate(76, 74)">
+      <path d="M16 -14 A21 21 0 0 0 -15 -15" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-12 -23 L-23 -12 L-8 -8 Z" fill="#0F172A"/>
+      <path d="M-19 6 A21 21 0 0 0 8 19" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M4 26 L18 19 L6 9 Z" fill="#0F172A"/>
+      <path d="M20 7 A21 21 0 0 0 18 -12" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M26 -7 L17 -20 L11 -6 Z" fill="#0F172A"/>
+    </g>
+
+    <!-- Connector Plus Badge -->
+    <circle cx="144" cy="74" r="10" fill="#0F172A" stroke="rgba(148,163,184,0.4)" stroke-width="1.5"/>
+    <path d="M139 74 H149 M144 69 V79" stroke="#2C9999" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Official Brazilian R-2 Dê a Preferência (Inverted Yield Triangle) -->
+    <path d="M162 22 L262 22 Q269 22 266 28 L215 128 Q212 134 209 128 L158 28 Q155 22 162 22 Z" fill="#FFFFFF" stroke="#DC2626" stroke-width="11" stroke-linejoin="round"/>
+  </g>
+</svg>

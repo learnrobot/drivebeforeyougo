@@ -1,0 +1,19 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="brPed" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#brPed)">
+    <!-- Official Brazilian A-32b Yellow Diamond Pedestrian Crosswalk Sign -->
+    <rect x="34" y="34" width="92" height="92" rx="10" transform="rotate(45 80 80)" fill="#FACC15" stroke="#0F172A" stroke-width="5"/>
+    <rect x="40" y="40" width="80" height="80" rx="6" transform="rotate(45 80 80)" stroke="#0F172A" stroke-width="2.5"/>
+    <!-- Pedestrian Silhouette -->
+    <circle cx="82" cy="53" r="6.5" fill="#0F172A"/>
+    <path d="M80 62 L76 80 L67 96 M76 80 L87 96 M78 65 L67 74 M80 65 L91 74" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crosswalk Stripes -->
+    <rect x="54" y="102" width="11" height="5" rx="1" fill="#0F172A"/>
+    <rect x="74" y="102" width="12" height="5" rx="1" fill="#0F172A"/>
+    <rect x="95" y="102" width="11" height="5" rx="1" fill="#0F172A"/>
+  </g>
+</svg>

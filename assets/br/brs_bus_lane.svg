@@ -1,0 +1,22 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="brBrs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#brBrs)">
+    <!-- Rio de Janeiro Exclusive Bus Lane (BRS) Sign -->
+    <rect x="20" y="14" width="120" height="132" rx="14" fill="#005EB8"/>
+    <rect x="26" y="20" width="108" height="120" rx="10" stroke="#FFFFFF" stroke-width="4"/>
+    <!-- Bus Graphic -->
+    <rect x="46" y="34" width="68" height="50" rx="8" fill="#FFFFFF"/>
+    <rect x="53" y="42" width="54" height="20" rx="3" fill="#005EB8"/>
+    <circle cx="59" cy="73" r="4.5" fill="#005EB8"/>
+    <circle cx="101" cy="73" r="4.5" fill="#005EB8"/>
+    <rect x="54" y="84" width="11" height="7" rx="2" fill="#FFFFFF"/>
+    <rect x="95" y="84" width="11" height="7" rx="2" fill="#FFFFFF"/>
+    <!-- BRS Badge -->
+    <rect x="34" y="102" width="92" height="28" rx="6" fill="#FACC15"/>
+    <text x="80" y="122" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="900" letter-spacing="2">BRS</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg viewBox="0 0 280 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="brLombada" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#brLombada)">
+    <!-- Official Brazilian A-18 Lombada (Speed Bump) Warning Sign -->
+    <rect x="34" y="32" width="84" height="84" rx="9" transform="rotate(45 76 74)" fill="#FACC15" stroke="#0F172A" stroke-width="4.5"/>
+    <rect x="40" y="38" width="72" height="72" rx="5" transform="rotate(45 76 74)" stroke="#0F172A" stroke-width="2.2"/>
+    <!-- Speed Bump Profile -->
+    <path d="M40 86 H56 Q76 58 96 86 H112 V92 H40 Z" fill="#0F172A"/>
+
+    <!-- Connector Plus Badge -->
+    <circle cx="144" cy="74" r="10" fill="#0F172A" stroke="rgba(148,163,184,0.4)" stroke-width="1.5"/>
+    <path d="M139 74 H149 M144 69 V79" stroke="#2C9999" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Official Brazilian R-19 40 km/h Speed Limit Sign -->
+    <circle cx="212" cy="74" r="56" fill="#FFFFFF" stroke="#DC2626" stroke-width="12"/>
+    <text x="212" y="80" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="900">40</text>
+    <text x="212" y="102" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="0.5">km/h</text>
+  </g>
+</svg>
