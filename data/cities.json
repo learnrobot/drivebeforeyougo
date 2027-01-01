@@ -1,0 +1,39 @@
+[
+  {
+    "id": "london",
+    "city": "London",
+    "country": "UK",
+    "symbol": "assets/symbols/big_ben.svg",
+    "driveSide": "Left-Hand",
+    "unit": "mph",
+    "status": "ready"
+  },
+  {
+    "id": "bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "symbol": "assets/symbols/wat_arun.svg",
+    "driveSide": "Left-Hand",
+    "unit": "km/h",
+    "status": "ready"
+  },
+  {
+    "id": "vancouver",
+    "city": "Vancouver",
+    "country": "Canada",
+    "symbol": "assets/symbols/maple_leaf.svg",
+    "driveSide": "Right-Hand",
+    "unit": "km/h",
+    "status": "ready"
+  },
+  {
+    "id": "rio-de-janeiro",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "region": "South America",
+    "symbol": "assets/symbols/christ_the_redeemer.svg",
+    "driveSide": "Right-Hand",
+    "unit": "km/h",
+    "status": "coming_soon"
+  }
+]

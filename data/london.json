@@ -1,0 +1,147 @@
+{
+  "id": "london",
+  "cityName": "London",
+  "country": "UK",
+  "pageTitle": "DriveAbroad · London",
+  "startTitle": "driving simulator : London, UK",
+  "finishTitle": "London Course Complete!",
+  "finishSubtitle": "You've completed all 8 London driving & UK road rule stages.",
+  "finishPerfectSubtitle": "Perfect! You mastered all 8 London traffic rules without a single mistake!",
+  "cockpit": {
+    "driveSide": "RHD",
+    "driveSideLabel": "RHD · UK Right-Hand Drive",
+    "speedUnit": "MPH",
+    "wheelBadgeTop": "UK",
+    "wheelBadgeSub": "RHD"
+  },
+  "stages": [
+    {
+      "id": "westminster-bridge",
+      "clipSrc": "./videos/london/clip1.mp4",
+      "shortTitle": "Westminster Bridge",
+      "signType": "keep-left",
+      "ruleTitle": "Keep Left",
+      "quiz": {
+        "question": "Where should the center line be while driving?",
+        "options": [
+          { "icon": "arrow-left", "label": "To your left" },
+          { "icon": "arrow-right", "label": "To your right" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Always keep the center line to your right"
+      }
+    },
+    {
+      "id": "yellow-box-junction",
+      "clipSrc": "./videos/london/clip2.mp4",
+      "shortTitle": "Yellow Box",
+      "signType": "yellow-box",
+      "ruleTitle": "Yellow Box",
+      "quiz": {
+        "question": "Green light, but the exit ahead is blocked. What should you do?",
+        "options": [
+          { "icon": "stop", "label": "Wait at stop line" },
+          { "icon": "car", "label": "Wait in the box" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Never enter unless your exit is clear"
+      }
+    },
+    {
+      "id": "parliament-square-roundabout",
+      "clipSrc": "./videos/london/clip3.mp4",
+      "shortTitle": "Parliament Sq",
+      "signType": "roundabout",
+      "ruleTitle": "UK Roundabout",
+      "quiz": {
+        "question": "Which way do you circulate, and who has priority?",
+        "options": [
+          { "icon": "rotate-ccw", "label": "Counter-clockwise · Left" },
+          { "icon": "rotate-cw", "label": "Clockwise · Right" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Go clockwise · Give way to the right"
+      }
+    },
+    {
+      "id": "whitehall-central-london",
+      "clipSrc": "./videos/london/clip4.mp4",
+      "shortTitle": "Whitehall",
+      "signType": "congestion-bus",
+      "ruleTitle": "C Zone & Bus",
+      "quiz": {
+        "question": "What must you do when entering a red 'C' zone?",
+        "options": [
+          { "icon": "free", "label": "Pass for free" },
+          { "icon": "pay", "label": "Pay the charge" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Pay the C Zone charge · Avoid bus lanes"
+      }
+    },
+    {
+      "id": "london-ulez",
+      "clipSrc": "./videos/london/clip5.mp4",
+      "shortTitle": "ULEZ Zone",
+      "signImage": "./assets/uk/ulez.svg",
+      "ruleTitle": "ULEZ Zone",
+      "quiz": {
+        "question": "When does London's ULEZ operate?",
+        "options": [
+          { "icon": "clock", "label": "Weekdays only" },
+          { "icon": "pay", "label": "24/7 · Daily fee" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "ULEZ runs 24/7 — non-compliant cars pay daily"
+      }
+    },
+    {
+      "id": "white-zigzag-lines",
+      "clipSrc": "./videos/london/clip6.mp4",
+      "shortTitle": "White Zig-Zag",
+      "signImage": "./assets/uk/white-zigzag.svg",
+      "ruleTitle": "White Zig-Zag",
+      "quiz": {
+        "question": "What is forbidden on white zig-zag crossing lines?",
+        "options": [
+          { "icon": "ban", "label": "Parking & overtaking" },
+          { "icon": "car", "label": "Driving straight" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "No parking or overtaking on white zig-zag lines"
+      }
+    },
+    {
+      "id": "20-mph-zone",
+      "clipSrc": "./videos/london/clip7.mp4",
+      "shortTitle": "20 mph Zone",
+      "signImage": "./assets/uk/20-mph-zone.svg",
+      "ruleTitle": "20 mph Zone",
+      "quiz": {
+        "question": "What must you follow inside a 20 mph zone?",
+        "options": [
+          { "icon": "speed", "label": "Max 20 mph · Humps" },
+          { "icon": "arrow-right", "label": "30 mph when clear" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Stay at 20 mph max and watch for traffic calming"
+      }
+    },
+    {
+      "id": "width-restriction",
+      "clipSrc": "./videos/london/clip8.mp4",
+      "shortTitle": "Width 6'6\"",
+      "signImage": "./assets/uk/width-restriction.svg",
+      "ruleTitle": "Width Limit 6'6\"",
+      "quiz": {
+        "question": "Can a vehicle wider than 6'6\" (2.0m) pass through?",
+        "options": [
+          { "icon": "ban", "label": "No · Must divert" },
+          { "icon": "car", "label": "Yes · Drive slowly" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "No vehicles wider than 6'6\" (2.0m) may enter"
+      }
+    }
+  ]
+}
