@@ -9,7 +9,7 @@
   "finishPerfectSubtitle": "Perfect! You mastered all 8 Rio de Janeiro traffic rules without a single mistake!",
   "cockpit": {
     "driveSide": "LHD",
-    "driveSideLabel": "LHD · Keep Right",
+    "driveSideLabel": "Keep Right / Left Wheel",
     "speedUnit": "KM/H",
     "wheelBadgeTop": "BR",
     "wheelBadgeSub": "LHD"

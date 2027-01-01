@@ -9,7 +9,7 @@
   "finishPerfectSubtitle": "Perfect! You mastered all 8 London traffic rules without a single mistake!",
   "cockpit": {
     "driveSide": "RHD",
-    "driveSideLabel": "RHD · Keep Left",
+    "driveSideLabel": "Keep Left / Right Wheel",
     "speedUnit": "MPH",
     "wheelBadgeTop": "UK",
     "wheelBadgeSub": "RHD"
