@@ -7,7 +7,7 @@
     "question": "Which side do you drive on in Thailand?",
     "options": ["⬅️ Left side (km/h)", "➡️ Right side (mph)"],
     "answer": 0,
-    "resultBadge": "⬅️ Left-hand traffic · Speed is in km/h"
+    "resultBadge": "⬅️ Keep Left · Speed is in km/h"
   },
   {
     "clip": "videos/bangkok/clip2.mp4",

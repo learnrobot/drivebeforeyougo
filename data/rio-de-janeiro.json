@@ -9,7 +9,7 @@
   "finishPerfectSubtitle": "Perfect! You mastered all 8 Rio de Janeiro traffic rules without a single mistake!",
   "cockpit": {
     "driveSide": "LHD",
-    "driveSideLabel": "LHD · Right-Hand Traffic (Keep Right)",
+    "driveSideLabel": "LHD · Keep Right",
     "speedUnit": "KM/H",
     "wheelBadgeTop": "BR",
     "wheelBadgeSub": "LHD"
@@ -28,7 +28,7 @@
           { "icon": "car", "label": "Keep going—your light is green" }
         ],
         "correctIndex": 0,
-        "coreRule": "In Brazil (right-hand traffic), pedestrians already in a crosswalk always have priority—even on a green light. Stay alert near Copacabana."
+        "coreRule": "In Brazil (Keep Right), pedestrians already in a crosswalk always have priority—even on a green light. Stay alert near Copacabana."
       }
     },
     {
@@ -54,7 +54,7 @@
       "signImage": "assets/br/brs_bus_lane.svg",
       "ruleTitle": "BRS Bus Lane",
       "quiz": {
-        "question": "Can a regular passenger car drive in Rio's right-hand 'BRS' (Bus Rapid Service) lane?",
+        "question": "Can a regular passenger car drive in Rio's right-side 'BRS' (Bus Rapid Service) lane?",
         "options": [
           { "icon": "car", "label": "Yes, when traffic is heavy" },
           { "icon": "ban", "label": "No, buses only (except right turns)" }
