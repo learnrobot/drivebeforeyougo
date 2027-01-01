@@ -38,13 +38,13 @@
       "signType": "yellow-box",
       "ruleTitle": "Yellow Box",
       "quiz": {
-        "question": "Green light, but the exit ahead is blocked. What should you do?",
+        "question": "Traffic is backed up ahead. Where should you wait?",
         "options": [
           { "icon": "stop", "label": "Wait at stop line" },
           { "icon": "car", "label": "Wait in the box" }
         ],
         "correctIndex": 0,
-        "coreRule": "Never enter unless your exit is clear"
+        "coreRule": "Never stop inside the yellow box."
       }
     },
     {
