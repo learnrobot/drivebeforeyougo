@@ -1,0 +1,155 @@
+{
+  "id": "rio-de-janeiro",
+  "cityName": "Rio de Janeiro",
+  "country": "Brazil",
+  "pageTitle": "Drive before you go · Rio de Janeiro",
+  "startTitle": "driving simulator : Rio de Janeiro, Brazil",
+  "finishTitle": "Rio de Janeiro Course Complete!",
+  "finishSubtitle": "You've completed all 8 Rio de Janeiro driving & Brazilian road rule stages.",
+  "finishPerfectSubtitle": "Perfect! You mastered all 8 Rio de Janeiro traffic rules without a single mistake!",
+  "cockpit": {
+    "driveSide": "LHD",
+    "driveSideLabel": "LHD · Right-Hand Traffic (Keep Right)",
+    "speedUnit": "KM/H",
+    "wheelBadgeTop": "BR",
+    "wheelBadgeSub": "LHD"
+  },
+  "stages": [
+    {
+      "id": "copacabana-crosswalk",
+      "clipSrc": "videos/rio-de-janeiro/clip1.mp4",
+      "shortTitle": "Copacabana",
+      "signImage": "assets/br/pedestrian_crosswalk.svg",
+      "ruleTitle": "Beachfront Crosswalks",
+      "quiz": {
+        "question": "Driving along Avenida Atlântica on a green light with beachgoers near the crosswalk, what should you do?",
+        "options": [
+          { "label": "Stay alert and yield to any pedestrians already crossing" },
+          { "label": "Keep your speed and honk so pedestrians step back" },
+          { "label": "Speed up to clear the crosswalk before anyone steps in" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "In Brazil (right-hand traffic), pedestrians already in a crosswalk always have priority—even on a green light. Stay alert near busy beachfront avenues like Copacabana."
+      }
+    },
+    {
+      "id": "ipanema-pare-stop",
+      "clipSrc": "videos/rio-de-janeiro/clip2.mp4",
+      "shortTitle": "Ipanema · PARE",
+      "signImage": "assets/br/pare_stop.svg",
+      "ruleTitle": "PARE Stop Sign",
+      "quiz": {
+        "question": "You reach a red octagonal 'PARE' sign in Ipanema and the cross street looks clear. What is legally required?",
+        "options": [
+          { "label": "Slow down to a rolling check and continue if empty" },
+          { "label": "Come to a complete full stop before the stop line" },
+          { "label": "Stop only if another vehicle is already in the junction" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "'PARE' means STOP in Portuguese. Brazilian traffic law requires a complete full stop before the stop line, even when the intersection looks completely clear."
+      }
+    },
+    {
+      "id": "downtown-brs-lane",
+      "clipSrc": "videos/rio-de-janeiro/clip3.mp4",
+      "shortTitle": "Downtown · BRS",
+      "signImage": "assets/br/brs_bus_lane.svg",
+      "ruleTitle": "BRS Bus Lane",
+      "quiz": {
+        "question": "Can a regular passenger car drive in Rio's right-hand 'BRS' (Bus Rapid Service) exclusive lane?",
+        "options": [
+          { "label": "Yes, whenever general traffic lanes are congested" },
+          { "label": "No—reserved for buses, except briefly to turn right where marked" },
+          { "label": "Yes, if there are two or more passengers in the car" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "BRS lanes are strictly reserved for buses and authorized vehicles during operating hours. Passenger cars risk automated fines unless briefly turning right where marked."
+      }
+    },
+    {
+      "id": "leblon-lombada-40",
+      "clipSrc": "videos/rio-de-janeiro/clip4.mp4",
+      "shortTitle": "Leblon · Lombada",
+      "signImage": "assets/br/lombada_40.svg",
+      "ruleTitle": "Lombada & 40 km/h",
+      "quiz": {
+        "question": "You see a yellow 'Lombada' (speed bump) warning sign paired with a 40 km/h sign in Leblon. How should you react?",
+        "options": [
+          { "label": "Slow down well before the bump to cross smoothly and safely" },
+          { "label": "Hold 40 km/h steadily so the suspension absorbs the impact" },
+          { "label": "Swerve onto the curb lane to bypass the speed bump" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Brazilian 'lombadas' (speed bumps) can be steep and abrupt. Brake smoothly well ahead of the bump to avoid underbody damage and maintain full control."
+      }
+    },
+    {
+      "id": "barra-rotatoria-yield",
+      "clipSrc": "videos/rio-de-janeiro/clip5.mp4",
+      "shortTitle": "Barra · Rotatória",
+      "signImage": "assets/br/rotatoria_yield.svg",
+      "ruleTitle": "Rotatória (Roundabout)",
+      "quiz": {
+        "question": "Approaching a 'Rotatória' (roundabout) in Barra da Tijuca with a yield triangle (Dê a Preferência), who has priority?",
+        "options": [
+          { "label": "Vehicles entering from the widest approaching avenue" },
+          { "label": "Vehicles already circulating inside the roundabout" },
+          { "label": "Whichever vehicle signals or flashes headlights first" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "At Brazilian roundabouts (counter-clockwise), vehicles already circulating inside always have right-of-way. Yield at the inverted triangle before merging."
+      }
+    },
+    {
+      "id": "flamengo-expressway-merge",
+      "clipSrc": "videos/rio-de-janeiro/clip6.mp4",
+      "shortTitle": "Flamengo Merge",
+      "signImage": "assets/br/expressway_merge.svg",
+      "ruleTitle": "Expressway Merging",
+      "quiz": {
+        "question": "Traffic is merging onto the multi-lane Aterro do Flamengo coastal expressway. What is the safest approach?",
+        "options": [
+          { "label": "Stop at the end of the ramp until every lane is clear" },
+          { "label": "Cut directly across to the fast left lane immediately" },
+          { "label": "Signal early, check blind spots, and match traffic speed smoothly" }
+        ],
+        "correctIndex": 2,
+        "coreRule": "On multi-lane coastal expressways like Aterro do Flamengo, signal early, check mirrors and blind spots, and match traffic speed smoothly when merging or changing lanes."
+      }
+    },
+    {
+      "id": "rio-mountain-tunnel",
+      "clipSrc": "videos/rio-de-janeiro/clip7.mp4",
+      "shortTitle": "Mountain Tunnel",
+      "signImage": "assets/br/tunnel_headlights.svg",
+      "ruleTitle": "Tunnel Headlights",
+      "quiz": {
+        "question": "You are entering a Rio mountain tunnel from bright sunny daylight. What does Brazilian law require?",
+        "options": [
+          { "label": "Turn on low-beam headlights and avoid changing lanes" },
+          { "label": "Leave headlights off during daytime if tunnel lamps are lit" },
+          { "label": "Switch on high beams and overtake slower vehicles quickly" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Brazilian traffic law requires low-beam headlights inside tunnels even during bright daylight. Stay in your lane while your eyes adjust to the light change."
+      }
+    },
+    {
+      "id": "lapa-night-driving",
+      "clipSrc": "videos/rio-de-janeiro/clip8.mp4",
+      "shortTitle": "Lapa Night",
+      "signImage": "assets/br/night_motoboy.svg",
+      "ruleTitle": "Lapa Night Hazards",
+      "quiz": {
+        "question": "Driving at night around Arcos da Lapa near taxis and nightlife, what key hazard should you watch closely for?",
+        "options": [
+          { "label": "Only brake lights of cars directly ahead in your lane" },
+          { "label": "Motorcycles (motoboys) filtering between lanes and sudden pedestrians" },
+          { "label": "Mandatory full stops at every green traffic signal" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "At night in bustling areas like Lapa, scan mirrors constantly for motorcycles ('motoboys') filtering between lanes and stay alert for pedestrians crossing unexpectedly."
+      }
+    }
+  ]
+}
