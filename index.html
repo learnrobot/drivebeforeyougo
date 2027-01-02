@@ -22,8 +22,10 @@
       content="Interactive City Driving Simulations &amp; Road Sign Guides"
     />
     <meta name="twitter:image" content="https://drivebeforeyougo.com/car.png" />
-    <script type="module" crossorigin src="./assets/index-DtSvjWth.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cp_eQ5xG.css">
+    <!-- Interactive 3D Globe (Globe.gl via CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/globe.gl"></script>
+    <script type="module" crossorigin src="./assets/index-BI_6RqUc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-hPku4pNx.css">
   </head>
   <body>
     <div id="app">
@@ -57,15 +59,23 @@
           </section>
 
           <div id="hub-error" class="hub-error glass hidden" role="alert"></div>
-
-          <section id="hub-grid" class="hub-grid" aria-label="Select a city"></section>
         </div>
 
-        <footer class="hub-footer">
-          <a href="https://learnrobot.com" class="home-link-btn glass" title="Go to learnrobot.com">
-            <span>www.learnrobot.com</span>
-          </a>
-        </footer>
+        <!-- Centered Interactive 3D Globe Stage -->
+        <div id="hub-globe-stage" class="hub-globe-stage" aria-label="Interactive 3D Earth globe">
+          <div id="globe-canvas" class="globe-canvas"></div>
+        </div>
+
+        <div class="hub-bottom-dock">
+          <p class="hub-globe-hint">Drag to rotate · Scroll to zoom · Click a city to drive</p>
+          <nav id="hub-quick-nav" class="hub-quick-nav glass" aria-label="Quick navigate to city"></nav>
+
+          <footer class="hub-footer">
+            <a href="https://learnrobot.com" class="home-link-btn glass" title="Go to learnrobot.com">
+              <span>www.learnrobot.com</span>
+            </a>
+          </footer>
+        </div>
       </main>
 
       <!-- ==================== CITY DRIVING SIMULATOR VIEW ==================== -->
