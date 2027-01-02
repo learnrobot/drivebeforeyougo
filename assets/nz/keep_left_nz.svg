@@ -1,0 +1,16 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="nzKeepLeft" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#nzKeepLeft)">
+    <!-- Official New Zealand White Regulatory KEEP LEFT Sign -->
+    <rect x="22" y="10" width="116" height="140" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <rect x="28" y="16" width="104" height="128" rx="6" stroke="#0F172A" stroke-width="2.5"/>
+    <!-- Curved Keep Left Arrow -->
+    <path d="M96 104 V72 Q96 52 76 52 H58" stroke="#0F172A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="62,38 38,52 62,66" fill="#0F172A"/>
+    <text x="80" y="128" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="900" letter-spacing="0.6">KEEP LEFT</text>
+  </g>
+</svg>

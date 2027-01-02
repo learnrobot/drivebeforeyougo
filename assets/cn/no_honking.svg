@@ -1,0 +1,17 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="cnNoHorn" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#cnNoHorn)">
+    <!-- Chinese Prohibitory No Honking Sign -->
+    <circle cx="80" cy="80" r="66" fill="#FFFFFF" stroke="#DC2626" stroke-width="14"/>
+    <!-- Horn Silhouette -->
+    <path d="M44 76 H66 L102 58 V102 L66 84 H44 Z" fill="#0F172A"/>
+    <circle cx="42" cy="80" r="6" fill="#0F172A"/>
+    <path d="M108 68 Q116 80 108 92" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Red Diagonal Slash -->
+    <line x1="36" y1="36" x2="124" y2="124" stroke="#DC2626" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="keMatatu" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#keMatatu)">
+    <!-- Kenya Warning Triangle: Matatu & Boda-Boda Caution -->
+    <path d="M80 14 L146 132 Q150 140 141 140 H19 Q10 140 14 132 Z" fill="#FFFFFF" stroke="#DC2626" stroke-width="12" stroke-linejoin="round"/>
+    <!-- Minibus / Matatu Icon -->
+    <rect x="46" y="74" width="44" height="30" rx="6" fill="#0F172A"/>
+    <rect x="52" y="80" width="32" height="11" rx="2.5" fill="#FFFFFF"/>
+    <circle cx="55" cy="106" r="5" fill="#0F172A"/>
+    <circle cx="81" cy="106" r="5" fill="#0F172A"/>
+    <!-- Boda-Boda Motorcycle Icon -->
+    <circle cx="96" cy="116" r="7" stroke="#0F172A" stroke-width="4"/>
+    <circle cx="118" cy="116" r="7" stroke="#0F172A" stroke-width="4"/>
+    <path d="M96 116 L104 102 H114 L118 116" stroke="#0F172A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="107" cy="92" r="4" fill="#0F172A"/>
+  </g>
+</svg>

@@ -1,0 +1,147 @@
+{
+  "id": "shanghai",
+  "cityName": "Shanghai",
+  "country": "China",
+  "pageTitle": "Drive before you go · Shanghai",
+  "startTitle": "driving simulator : Shanghai, China",
+  "finishTitle": "Shanghai Course Complete!",
+  "finishSubtitle": "You've completed all 8 Shanghai driving & Chinese road rule stages.",
+  "finishPerfectSubtitle": "Perfect! You mastered all 8 Shanghai traffic rules without a single mistake!",
+  "cockpit": {
+    "driveSide": "LHD",
+    "driveSideLabel": "Keep Right / Left Wheel",
+    "speedUnit": "KM/H",
+    "wheelBadgeTop": "CN",
+    "wheelBadgeSub": "LHD"
+  },
+  "stages": [
+    {
+      "id": "shanghai-keep-right",
+      "clipSrc": "videos/shanghai/clip1.mp4",
+      "shortTitle": "Keep Right · km/h",
+      "signImage": "assets/cn/keep_right.svg",
+      "ruleTitle": "Keep Right · km/h",
+      "quiz": {
+        "question": "Which side of the road do you drive on in Shanghai, and what speed unit is used?",
+        "options": [
+          { "icon": "arrow-right", "label": "Right side (km/h)" },
+          { "icon": "arrow-left", "label": "Left side (mph)" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Mainland China uses Right-Hand Traffic (Keep Right / Left-Hand Drive) and metric speed limits in km/h."
+      }
+    },
+    {
+      "id": "shanghai-ting-stop",
+      "clipSrc": "videos/shanghai/clip2.mp4",
+      "shortTitle": "STOP (停)",
+      "signImage": "assets/cn/stop_ting.svg",
+      "ruleTitle": "STOP Sign (停)",
+      "quiz": {
+        "question": "You approach a red octagonal '停' sign at a Shanghai side street. What must you do?",
+        "options": [
+          { "icon": "car", "label": "Slow down and roll through" },
+          { "icon": "stop", "label": "Come to a complete full stop" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "'停' (Tíng) means STOP. Come to a full stop behind the stop line and yield to cross traffic before proceeding."
+      }
+    },
+    {
+      "id": "shanghai-right-on-red",
+      "clipSrc": "videos/shanghai/clip3.mp4",
+      "shortTitle": "Right on Red",
+      "signImage": "assets/cn/right_on_red.svg",
+      "ruleTitle": "Right Turn on Red",
+      "quiz": {
+        "question": "At a Shanghai intersection, the right-turn signal is a red RIGHT ARROW. Can you turn right?",
+        "options": [
+          { "icon": "ban", "label": "No, wait for green arrow" },
+          { "icon": "arrow-right", "label": "Yes, turn anytime on red" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "In China, you may turn right on a circular red light after yielding, but a red right-turn ARROW strictly prohibits turning until green."
+      }
+    },
+    {
+      "id": "shanghai-elevated-hours",
+      "clipSrc": "videos/shanghai/clip4.mp4",
+      "shortTitle": "Elevated Rd",
+      "signImage": "assets/cn/elevated_plate.svg",
+      "ruleTitle": "Elevated Road Plate Ban",
+      "quiz": {
+        "question": "Driving a rental with a non-Shanghai (non-沪) plate at 9:00 AM on a Tuesday. Can you enter an elevated expressway?",
+        "options": [
+          { "icon": "car", "label": "Yes, any plate is allowed" },
+          { "icon": "ban", "label": "No, restricted 07:00–20:00 Mon–Fri" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Shanghai's elevated expressways ban non-local (外牌) license plates on weekdays from 07:00 to 20:00 with automatic camera enforcement."
+      }
+    },
+    {
+      "id": "shanghai-ebike-lane",
+      "clipSrc": "videos/shanghai/clip5.mp4",
+      "shortTitle": "E-Bike Lane",
+      "signImage": "assets/cn/ebike_lane.svg",
+      "ruleTitle": "E-Bike & Non-Motor Lane",
+      "quiz": {
+        "question": "You are about to turn right across a dedicated non-motorized lane in Shanghai. What must you check closely?",
+        "options": [
+          { "icon": "arrow-right", "label": "Right mirror & silent e-bikes" },
+          { "icon": "car", "label": "Only cars in front of you" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Silent electric scooters and delivery e-bikes travel quickly in Shanghai's right-side non-motorized lanes. Always yield before turning right."
+      }
+    },
+    {
+      "id": "shanghai-bus-lane",
+      "clipSrc": "videos/shanghai/clip6.mp4",
+      "shortTitle": "Bus Lane",
+      "signImage": "assets/cn/bus_lane.svg",
+      "ruleTitle": "Peak-Hour Bus Lane",
+      "quiz": {
+        "question": "It is 8:15 AM on a weekday in Puxi. Can a private car drive in a marked yellow-dashed bus lane?",
+        "options": [
+          { "icon": "ban", "label": "No, buses only during peak hours" },
+          { "icon": "car", "label": "Yes, if no bus is behind you" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Shanghai bus lanes are camera-enforced during posted peak periods (typically 07:00–10:00 & 16:00–19:00). Stay in regular lanes."
+      }
+    },
+    {
+      "id": "shanghai-no-honking",
+      "clipSrc": "videos/shanghai/clip7.mp4",
+      "shortTitle": "No Honking",
+      "signImage": "assets/cn/no_honking.svg",
+      "ruleTitle": "Outer Ring No-Horn Zone",
+      "quiz": {
+        "question": "Traffic is slow inside Shanghai's Outer Ring Road and the car ahead hesitates. Should you honk your horn?",
+        "options": [
+          { "icon": "car", "label": "Yes, a quick beep is fine" },
+          { "icon": "ban", "label": "No, honking is strictly banned" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Honking is prohibited 24/7 inside Shanghai's Outer Ring Road. Acoustic 'sound-sonar' cameras automatically fine drivers who honk."
+      }
+    },
+    {
+      "id": "shanghai-crosswalk-yield",
+      "clipSrc": "videos/shanghai/clip8.mp4",
+      "shortTitle": "Yield Crosswalk",
+      "signImage": "assets/cn/pedestrian_yield.svg",
+      "ruleTitle": "Yield to Pedestrians",
+      "quiz": {
+        "question": "A pedestrian steps onto a zebra crosswalk ahead of your lane in Shanghai. What does the law require?",
+        "options": [
+          { "icon": "stop", "label": "Slow down & stop to yield" },
+          { "icon": "speed", "label": "Pass quickly before they reach you" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Chinese traffic law strictly enforces yielding to pedestrians in crosswalks (礼让行人), backed by intersection cameras and license penalty points."
+      }
+    }
+  ]
+}

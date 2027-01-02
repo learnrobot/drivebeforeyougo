@@ -1,0 +1,19 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="keRoundabout" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#keRoundabout)">
+    <!-- Kenya / Commonwealth Warning Triangle: Clockwise Roundabout -->
+    <path d="M80 14 L146 132 Q150 140 141 140 H19 Q10 140 14 132 Z" fill="#FFFFFF" stroke="#DC2626" stroke-width="12" stroke-linejoin="round"/>
+    <g transform="translate(80, 96)">
+      <path d="M-14 -20 A24 24 0 0 1 17 -17" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+      <path d="M13 -27 L25 -14 L8 -10 Z" fill="#0F172A"/>
+      <path d="M23 0 A24 24 0 0 1 -6 23" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1 29 L-16 23 L-4 11 Z" fill="#0F172A"/>
+      <path d="M-21 11 A24 24 0 0 1 -19 -14" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-29 -9 L-17 -24 L-12 -8 Z" fill="#0F172A"/>
+    </g>
+  </g>
+</svg>

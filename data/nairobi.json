@@ -1,0 +1,147 @@
+{
+  "id": "nairobi",
+  "cityName": "Nairobi",
+  "country": "Kenya",
+  "pageTitle": "Drive before you go · Nairobi",
+  "startTitle": "driving simulator : Nairobi, Kenya",
+  "finishTitle": "Nairobi Course Complete!",
+  "finishSubtitle": "You've completed all 8 Nairobi driving & Kenyan road rule stages.",
+  "finishPerfectSubtitle": "Perfect! You mastered all 8 Nairobi traffic rules without a single mistake!",
+  "cockpit": {
+    "driveSide": "RHD",
+    "driveSideLabel": "Keep Left / Right Wheel",
+    "speedUnit": "KM/H",
+    "wheelBadgeTop": "KE",
+    "wheelBadgeSub": "RHD"
+  },
+  "stages": [
+    {
+      "id": "nairobi-keep-left",
+      "clipSrc": "videos/nairobi/clip1.mp4",
+      "shortTitle": "Keep Left · km/h",
+      "signImage": "assets/ke/keep_left.svg",
+      "ruleTitle": "Keep Left · km/h",
+      "quiz": {
+        "question": "Which side of the road do you drive on in Nairobi, Kenya?",
+        "options": [
+          { "icon": "arrow-left", "label": "Left side (km/h)" },
+          { "icon": "arrow-right", "label": "Right side (mph)" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Kenya follows Left-Hand Traffic (Keep Left / Right-Hand Drive) with speed limits posted in km/h."
+      }
+    },
+    {
+      "id": "nairobi-roundabout",
+      "clipSrc": "videos/nairobi/clip2.mp4",
+      "shortTitle": "Roundabout",
+      "signImage": "assets/ke/roundabout_ke.svg",
+      "ruleTitle": "Clockwise Roundabout",
+      "quiz": {
+        "question": "Entering a major Nairobi roundabout (such as Uhuru Highway), which direction do you circulate and who has priority?",
+        "options": [
+          { "icon": "rotate-ccw", "label": "Counter-clockwise · Yield left" },
+          { "icon": "rotate-cw", "label": "Clockwise · Give way to the right" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Kenyan roundabouts circulate clockwise. Always give way to vehicles already circulating from your right before entering."
+      }
+    },
+    {
+      "id": "nairobi-stop-sign",
+      "clipSrc": "videos/nairobi/clip3.mp4",
+      "shortTitle": "STOP Sign",
+      "signImage": "assets/ke/stop_ke.svg",
+      "ruleTitle": "Mandatory Full STOP",
+      "quiz": {
+        "question": "You reach a red octagonal STOP sign at a Westlands junction and traffic looks light. What must you do?",
+        "options": [
+          { "icon": "stop", "label": "Come to a complete full stop" },
+          { "icon": "car", "label": "Roll through if no cars are close" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "A red STOP sign requires a full stop behind the solid white stop line before checking both ways and proceeding safely."
+      }
+    },
+    {
+      "id": "nairobi-bumps-50",
+      "clipSrc": "videos/nairobi/clip4.mp4",
+      "shortTitle": "Bumps · 50 km/h",
+      "signImage": "assets/ke/bumps_50.svg",
+      "ruleTitle": "Speed Bumps & 50 km/h",
+      "quiz": {
+        "question": "What is the standard urban speed limit in Nairobi, and how should you approach unmarked or signed tarmac bumps?",
+        "options": [
+          { "icon": "speed", "label": "Max 50 km/h · Slow early for bumps" },
+          { "icon": "car", "label": "Max 80 km/h · Keep steady speed" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Nairobi's default urban limit is 50 km/h. Tarmac speed bumps are tall and frequent—reduce speed smoothly well before crossing."
+      }
+    },
+    {
+      "id": "nairobi-matatu-boda",
+      "clipSrc": "videos/nairobi/clip5.mp4",
+      "shortTitle": "Matatus & Boda",
+      "signImage": "assets/ke/matatu_boda.svg",
+      "ruleTitle": "Matatus & Boda-Boda",
+      "quiz": {
+        "question": "Driving beside matatus (minibuses) and boda-boda motorcycles in Nairobi traffic, what defensive habit is essential?",
+        "options": [
+          { "icon": "car", "label": "Follow closely to hold your lane" },
+          { "icon": "arrow-left", "label": "Keep extra space & check blind spots" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Matatus may pull over abruptly for passengers and boda-bodas filter through tight gaps. Maintain extra following distance and scan all mirrors."
+      }
+    },
+    {
+      "id": "nairobi-expressway-toll",
+      "clipSrc": "videos/nairobi/clip6.mp4",
+      "shortTitle": "Expressway Toll",
+      "signImage": "assets/ke/expressway_toll.svg",
+      "ruleTitle": "Expressway ETC vs MTC",
+      "quiz": {
+        "question": "Your rental car does NOT have an ETC electronic toll tag on the Nairobi Expressway. Which toll lane should you take?",
+        "options": [
+          { "icon": "pay", "label": "MTC lane (Manual Cash / Card)" },
+          { "icon": "car", "label": "ETC lane (Electronic Tag Only)" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Use the MTC (Manual Toll Collection) lane to pay by cash, card, or M-Pesa. Entering an ETC-only lane without a tag blocks the barrier."
+      }
+    },
+    {
+      "id": "nairobi-zebra-crossing",
+      "clipSrc": "videos/nairobi/clip7.mp4",
+      "shortTitle": "Zebra Crossing",
+      "signImage": "assets/ke/zebra_crossing.svg",
+      "ruleTitle": "Zebra Crossing Priority",
+      "quiz": {
+        "question": "Pedestrians are stepping onto a marked zebra crossing in central Nairobi. What must you do?",
+        "options": [
+          { "icon": "stop", "label": "Stop and let them cross safely" },
+          { "icon": "speed", "label": "Flash lights and drive past" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Pedestrians have right-of-way at zebra crossings in Kenya. Slow down early, stop before the stripes, and never overtake a vehicle stopped at a crossing."
+      }
+    },
+    {
+      "id": "nairobi-no-overtaking",
+      "clipSrc": "videos/nairobi/clip8.mp4",
+      "shortTitle": "No Overtaking",
+      "signImage": "assets/ke/no_overtaking.svg",
+      "ruleTitle": "No Overtaking Zone",
+      "quiz": {
+        "question": "You see a red-ringed No Overtaking sign and a continuous solid center line ahead. Can you pass a slower truck?",
+        "options": [
+          { "icon": "car", "label": "Yes, if you accelerate quickly" },
+          { "icon": "ban", "label": "No, stay in your lane until clear" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Never cross a continuous solid center line or overtake in a posted No Overtaking zone—wait until broken lines and clear sightlines return."
+      }
+    }
+  ]
+}

@@ -44,6 +44,26 @@
     "symbol": "assets/symbols/oriental_pearl.svg",
     "driveSide": "Keep Right",
     "unit": "km/h",
-    "status": "coming_soon"
+    "status": "ready"
+  },
+  {
+    "id": "nairobi",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "region": "East Africa",
+    "symbol": "assets/symbols/nairobi_kicc.svg",
+    "driveSide": "Keep Left",
+    "unit": "km/h",
+    "status": "ready"
+  },
+  {
+    "id": "queenstown",
+    "city": "Queenstown",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "symbol": "assets/symbols/remarkables_nz.svg",
+    "driveSide": "Keep Left",
+    "unit": "km/h",
+    "status": "ready"
   }
 ]

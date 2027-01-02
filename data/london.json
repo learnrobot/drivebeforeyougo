@@ -40,7 +40,7 @@
       "quiz": {
         "question": "Traffic is backed up ahead. Where should you wait?",
         "options": [
-          { "icon": "stop", "label": "Wait before the box" },
+          { "icon": "stop", "label": "Wait at stop line" },
           { "icon": "car", "label": "Wait in the box" }
         ],
         "correctIndex": 0,

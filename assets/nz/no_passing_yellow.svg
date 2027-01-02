@@ -1,0 +1,25 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="nzYellowLine" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#nzYellowLine)">
+    <!-- New Zealand Solid Yellow No-Passing Center Line Road Diagram -->
+    <rect x="16" y="14" width="128" height="132" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="3.5"/>
+    <!-- Left Edge White Line & Right Edge White Line -->
+    <line x1="30" y1="24" x2="30" y2="136" stroke="#FFFFFF" stroke-width="4" stroke-opacity="0.7"/>
+    <line x1="130" y1="24" x2="130" y2="136" stroke="#FFFFFF" stroke-width="4" stroke-opacity="0.7"/>
+    <!-- Solid Yellow No-Passing Line on Left (Your) Side + Dashed White Line -->
+    <line x1="74" y1="24" x2="74" y2="136" stroke="#FACC15" stroke-width="7" stroke-linecap="round"/>
+    <line x1="86" y1="28" x2="86" y2="132" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 10"/>
+    <!-- Car Staying in Left Lane -->
+    <rect x="40" y="64" width="22" height="36" rx="6" fill="#38BDF8"/>
+    <rect x="44" y="72" width="14" height="10" rx="2" fill="#0F172A"/>
+    <!-- Red X Over Crossing Attempt -->
+    <circle cx="108" cy="78" r="15" fill="#DC2626"/>
+    <path d="M101 71 L115 85 M115 71 L101 85" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <rect x="26" y="114" width="108" height="22" rx="5" fill="#0F172A" stroke="#FACC15" stroke-width="2"/>
+    <text x="80" y="129" text-anchor="middle" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="900" letter-spacing="0.6">NO PASSING</text>
+  </g>
+</svg>

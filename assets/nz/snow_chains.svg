@@ -1,0 +1,24 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="nzChains" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#nzChains)">
+    <!-- Official New Zealand Alpine Snow Chains Mandatory Sign -->
+    <rect x="18" y="12" width="124" height="136" rx="12" fill="#005EB8" stroke="#FFFFFF" stroke-width="4"/>
+    <!-- Tire with Chain Links -->
+    <circle cx="80" cy="64" r="30" stroke="#FFFFFF" stroke-width="9"/>
+    <circle cx="80" cy="64" r="14" stroke="#38BDF8" stroke-width="3.5"/>
+    <line x1="80" y1="30" x2="80" y2="44" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="80" y1="84" x2="80" y2="98" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="46" y1="64" x2="60" y2="64" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="100" y1="64" x2="114" y2="64" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="56" y1="40" x2="66" y2="50" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+    <line x1="94" y1="78" x2="104" y2="88" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+    <line x1="104" y1="40" x2="94" y2="50" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+    <line x1="66" y1="78" x2="56" y2="88" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+    <rect x="28" y="106" width="104" height="30" rx="6" fill="#0A2540"/>
+    <text x="80" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="900" letter-spacing="0.5">SNOW CHAINS</text>
+  </g>
+</svg>

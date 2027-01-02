@@ -1,0 +1,20 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="nzPassing" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#nzPassing)">
+    <!-- Official New Zealand Keep Left Unless Passing Sign -->
+    <rect x="18" y="10" width="124" height="140" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <rect x="24" y="16" width="112" height="128" rx="6" stroke="#0F172A" stroke-width="2"/>
+    <text x="80" y="42" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">KEEP LEFT</text>
+    <text x="80" y="59" text-anchor="middle" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800">UNLESS PASSING</text>
+    <!-- Two Upward Lanes -->
+    <path d="M56 126 V84" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/>
+    <polygon points="56,69 44,88 68,88" fill="#0F172A"/>
+    <line x1="80" y1="74" x2="80" y2="128" stroke="#64748B" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M104 126 V84" stroke="#005EB8" stroke-width="9" stroke-linecap="round"/>
+    <polygon points="104,69 92,88 116,88" fill="#005EB8"/>
+  </g>
+</svg>

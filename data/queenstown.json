@@ -1,0 +1,147 @@
+{
+  "id": "queenstown",
+  "cityName": "Queenstown",
+  "country": "New Zealand",
+  "pageTitle": "Drive before you go · Queenstown",
+  "startTitle": "driving simulator : Queenstown, New Zealand",
+  "finishTitle": "Queenstown Course Complete!",
+  "finishSubtitle": "You've completed all 8 Queenstown driving & New Zealand road rule stages.",
+  "finishPerfectSubtitle": "Perfect! You mastered all 8 Queenstown traffic rules without a single mistake!",
+  "cockpit": {
+    "driveSide": "RHD",
+    "driveSideLabel": "Keep Left / Right Wheel",
+    "speedUnit": "KM/H",
+    "wheelBadgeTop": "NZ",
+    "wheelBadgeSub": "RHD"
+  },
+  "stages": [
+    {
+      "id": "queenstown-keep-left",
+      "clipSrc": "videos/queenstown/clip1.mp4",
+      "shortTitle": "Keep Left · km/h",
+      "signImage": "assets/nz/keep_left_nz.svg",
+      "ruleTitle": "Keep Left · km/h",
+      "quiz": {
+        "question": "Leaving a scenic lookout near Lake Wakatipu in Queenstown, which side of the road must you drive on?",
+        "options": [
+          { "icon": "arrow-left", "label": "Keep Left (km/h)" },
+          { "icon": "arrow-right", "label": "Keep Right (mph)" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "New Zealand drives on the left (RHD) with metric km/h limits. Double-check your lane whenever pulling out of car parks or scenic stops."
+      }
+    },
+    {
+      "id": "queenstown-give-way",
+      "clipSrc": "videos/queenstown/clip2.mp4",
+      "shortTitle": "Give Way Rule",
+      "signImage": "assets/nz/give_way_nz.svg",
+      "ruleTitle": "NZ Give Way Rule",
+      "quiz": {
+        "question": "You are turning right across an uncontrolled intersection while an oncoming car is turning left into the same road. Who goes first?",
+        "options": [
+          { "icon": "arrow-left", "label": "The oncoming left-turning car" },
+          { "icon": "arrow-right", "label": "You go first when turning right" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Under New Zealand's Give Way rule, vehicles turning right must give way to oncoming vehicles going straight OR turning left."
+      }
+    },
+    {
+      "id": "queenstown-roundabout",
+      "clipSrc": "videos/queenstown/clip3.mp4",
+      "shortTitle": "NZ Roundabout",
+      "signImage": "assets/nz/roundabout_nz.svg",
+      "ruleTitle": "Roundabout Priority",
+      "quiz": {
+        "question": "Approaching the Frankton roundabout in Queenstown, who must you give way to and how do you exit?",
+        "options": [
+          { "icon": "rotate-cw", "label": "Yield to right · Signal left to exit" },
+          { "icon": "rotate-ccw", "label": "Yield to left · No exit signal" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "New Zealand roundabouts go clockwise. Give way to all traffic from your right, and signal left as you pass the exit before yours."
+      }
+    },
+    {
+      "id": "queenstown-one-lane-bridge",
+      "clipSrc": "videos/queenstown/clip4.mp4",
+      "shortTitle": "One-Lane Bridge",
+      "signImage": "assets/nz/one_lane_bridge.svg",
+      "ruleTitle": "One-Lane Bridge Priority",
+      "quiz": {
+        "question": "Approaching a one-lane alpine bridge, your direction has the SMALL RED arrow and oncoming traffic has the LARGE BLACK arrow. What do you do?",
+        "options": [
+          { "icon": "stop", "label": "Give way to oncoming vehicles" },
+          { "icon": "car", "label": "You have priority—cross first" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "On NZ one-lane bridges, the small red arrow means YOU must give way and wait until oncoming traffic clears the bridge."
+      }
+    },
+    {
+      "id": "queenstown-passing-lane",
+      "clipSrc": "videos/queenstown/clip5.mp4",
+      "shortTitle": "Passing Lane",
+      "signImage": "assets/nz/passing_lane.svg",
+      "ruleTitle": "Keep Left Unless Passing",
+      "quiz": {
+        "question": "Driving along State Highway 6 beside Lake Wakatipu, which lane should you stay in when not overtaking?",
+        "options": [
+          { "icon": "arrow-left", "label": "Keep in the left lane" },
+          { "icon": "arrow-right", "label": "Cruise in the right lane" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "On New Zealand highways and passing lanes, always keep left unless actively overtaking slower vehicles—and let faster traffic pass safely."
+      }
+    },
+    {
+      "id": "queenstown-curve-advisory",
+      "clipSrc": "videos/queenstown/clip6.mp4",
+      "shortTitle": "Curve Advisory",
+      "signImage": "assets/nz/curve_advisory.svg",
+      "ruleTitle": "Alpine Curve Advisory",
+      "quiz": {
+        "question": "You see a yellow diamond curve sign with a black '45' plate approaching Devil's Staircase or Crown Range. What does it mean?",
+        "options": [
+          { "icon": "speed", "label": "Recommended safe curve speed (45 km/h)" },
+          { "icon": "car", "label": "Minimum highway speed (45 km/h)" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "Yellow advisory speed signs show the safe comfortable speed for sharp alpine bends. Brake smoothly before entering the corner, not mid-turn."
+      }
+    },
+    {
+      "id": "queenstown-snow-chains",
+      "clipSrc": "videos/queenstown/clip7.mp4",
+      "shortTitle": "Snow Chains",
+      "signImage": "assets/nz/snow_chains.svg",
+      "ruleTitle": "Winter Snow Chains",
+      "quiz": {
+        "question": "Heading up the Crown Range or Remarkables alpine road in winter with 'Chains Must Be Carried' posted. What is required?",
+        "options": [
+          { "icon": "car", "label": "Optional if driving carefully" },
+          { "icon": "stop", "label": "Carry chains & fit at chain bays" }
+        ],
+        "correctIndex": 1,
+        "coreRule": "Queenstown alpine roads can turn icy rapidly in winter. Carry chains when signs advise and fit them at designated chain-fitting bays when required."
+      }
+    },
+    {
+      "id": "queenstown-no-passing-yellow",
+      "clipSrc": "videos/queenstown/clip8.mp4",
+      "shortTitle": "No-Passing Line",
+      "signImage": "assets/nz/no_passing_yellow.svg",
+      "ruleTitle": "Solid Yellow Center Line",
+      "quiz": {
+        "question": "There is a solid yellow line on your side of the highway center line behind a campervan. Can you overtake?",
+        "options": [
+          { "icon": "ban", "label": "No, overtaking is strictly forbidden" },
+          { "icon": "arrow-right", "label": "Yes, if you see 50 m ahead" }
+        ],
+        "correctIndex": 0,
+        "coreRule": "In New Zealand, a solid yellow line on your side of the center line strictly bans crossing to overtake because of blind curves or crests."
+      }
+    }
+  ]
+}

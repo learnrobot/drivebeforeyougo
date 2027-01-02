@@ -1,0 +1,19 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="cnPed" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#cnPed)">
+    <!-- Chinese Blue Pedestrian Crosswalk Sign -->
+    <rect x="16" y="16" width="128" height="128" rx="14" fill="#005EB8" stroke="#FFFFFF" stroke-width="4"/>
+    <polygon points="80,28 134,126 26,126" fill="#FFFFFF"/>
+    <!-- Walking Pedestrian -->
+    <circle cx="80" cy="57" r="8" fill="#0F172A"/>
+    <path d="M80 67 L74 88 L64 108 M76 85 L88 94 L94 108 M67 78 L80 71 L93 80" stroke="#0F172A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Zebra Stripes -->
+    <rect x="44" y="114" width="14" height="6" rx="1.5" fill="#0F172A"/>
+    <rect x="73" y="114" width="14" height="6" rx="1.5" fill="#0F172A"/>
+    <rect x="102" y="114" width="14" height="6" rx="1.5" fill="#0F172A"/>
+  </g>
+</svg>

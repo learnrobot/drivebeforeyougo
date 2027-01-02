@@ -1,0 +1,33 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Neon Line-Art: KICC Tower & Acacia Horizon, Nairobi -->
+  <!-- Ground horizon -->
+  <line x1="16" y1="108" x2="104" y2="108" stroke="#2C9999" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+
+  <!-- Radiant Equatorial Sun Arc -->
+  <path d="M80 34 A11 11 0 1 1 94 48" stroke="#FFFB03" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="84" cy="40" r="2.2" fill="#FFFB03"/>
+
+  <!-- KICC Iconic Revolving Helipad Crown & Spire -->
+  <line x1="56" y1="12" x2="56" y2="21" stroke="#FFFB03" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M40 28 L44 21 H68 L72 28 Z" stroke="#E2E8F0" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="42" y1="28" x2="70" y2="28" stroke="#FFFB03" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- KICC Fluted Cylindrical Tower -->
+  <rect x="44" y="28" width="24" height="58" rx="1.5" stroke="#E2E8F0" stroke-width="2.3" stroke-linejoin="round"/>
+  <line x1="50" y1="28" x2="50" y2="86" stroke="#2C9999" stroke-width="1.7"/>
+  <line x1="56" y1="28" x2="56" y2="86" stroke="#2C9999" stroke-width="1.7"/>
+  <line x1="62" y1="28" x2="62" y2="86" stroke="#2C9999" stroke-width="1.7"/>
+  <line x1="44" y1="46" x2="68" y2="46" stroke="#2C9999" stroke-width="1.5" stroke-opacity="0.75"/>
+  <line x1="44" y1="66" x2="68" y2="66" stroke="#2C9999" stroke-width="1.5" stroke-opacity="0.75"/>
+
+  <!-- KICC Plenary Amphitheater Conical Dome (Left) -->
+  <path d="M22 108 L31 84 L44 90 V108" stroke="#E2E8F0" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="31" y1="84" x2="31" y2="108" stroke="#2C9999" stroke-width="1.6"/>
+
+  <!-- Base Podium -->
+  <path d="M40 86 H74 L78 108 H38 Z" stroke="#E2E8F0" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Flat-Topped Kenyan Acacia Tree Silhouette (Right) -->
+  <path d="M89 108 V84 M89 92 L82 84 M89 90 L96 84" stroke="#2C9999" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M76 84 Q89 75 102 84 Z" stroke="#FFFB03" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

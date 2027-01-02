@@ -1,0 +1,17 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="nzOneLane" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#nzOneLane)">
+    <!-- Official New Zealand One-Lane Bridge Give Way Sign (RG-19: Small Red Arrow = You Give Way, Big Black/White Arrow = Priority) -->
+    <circle cx="80" cy="80" r="68" fill="#FFFFFF" stroke="#DC2626" stroke-width="12"/>
+    <!-- Left Smaller Red Arrow Going Up (Your Direction = Must Give Way) -->
+    <path d="M54 114 V68" stroke="#DC2626" stroke-width="11" stroke-linecap="round"/>
+    <polygon points="54,46 38,72 70,72" fill="#DC2626"/>
+    <!-- Right Larger Black Arrow Coming Down (Oncoming = Priority) -->
+    <path d="M104 42 V94" stroke="#0F172A" stroke-width="16" stroke-linecap="round"/>
+    <polygon points="104,122 82,88 126,88" fill="#0F172A"/>
+  </g>
+</svg>

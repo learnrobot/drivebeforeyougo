@@ -1,0 +1,17 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="cnEbike" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#cnEbike)">
+    <!-- Chinese Warning Triangle: E-Bike / Non-Motorized Lane Caution -->
+    <path d="M80 14 L146 132 Q150 140 141 140 H19 Q10 140 14 132 Z" fill="#FACC15" stroke="#0F172A" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Bicycle / E-Scooter Icon -->
+    <circle cx="56" cy="112" r="13" stroke="#0F172A" stroke-width="5"/>
+    <circle cx="104" cy="112" r="13" stroke="#0F172A" stroke-width="5"/>
+    <path d="M56 112 L72 86 H94 L104 112 M72 86 L82 112 H56 M92 74 H102" stroke="#0F172A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lightning Bolt for E-Bike -->
+    <path d="M84 52 L75 68 H83 L78 80 L91 64 H83 Z" fill="#0F172A"/>
+  </g>
+</svg>
